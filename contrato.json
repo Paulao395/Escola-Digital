@@ -1,0 +1,18 @@
+{
+  "versao": 1,
+  "tema": "Escola Digital",
+  "recurso": {
+    "caminho": "/cursos",
+    "visibilidade": "publico-leitura",
+    "camposObrigatorios": ["titulo", "descricao"],
+    "exemploValido": {
+      "titulo": "Desenvolvimento Web com Express",
+      "descricao": "Aprenda a construir APIs RESTful em camadas.",
+      "carga_horaria": 40
+    },
+    "exemploInvalido": {
+      "titulo": "Curso sem descrição",
+      "carga_horaria": -10
+    }
+  }
+}
